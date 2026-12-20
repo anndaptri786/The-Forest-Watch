@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "name": "forest_watch_conservation_areas",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CA-SEBANGAU",
+        "name": "Taman Nasional Sebangau",
+        "type": "national_park",
+        "province": "Kalimantan Tengah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [111.35, -2.41],
+            [111.6, -2.4],
+            [111.62, -2.55],
+            [111.55, -2.66],
+            [111.38, -2.64],
+            [111.34, -2.52],
+            [111.35, -2.41]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CA-BUKITRAYA",
+        "name": "Hutan Lindung Bukit Raya",
+        "type": "protected_forest",
+        "province": "Kalimantan Tengah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [111.7, -2.14],
+            [111.92, -2.15],
+            [111.95, -2.3],
+            [111.78, -2.34],
+            [111.68, -2.25],
+            [111.7, -2.14]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CA-KATINGAN",
+        "name": "Cagar Alam Sungai Katingan",
+        "type": "nature_reserve",
+        "province": "Kalimantan Tengah"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [111.2, -2.7],
+            [111.4, -2.71],
+            [111.42, -2.85],
+            [111.25, -2.86],
+            [111.18, -2.78],
+            [111.2, -2.7]
+          ]
+        ]
+      }
+    }
+  ]
+}

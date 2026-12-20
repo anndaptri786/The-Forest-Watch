@@ -1,0 +1,48 @@
+name: forest_watch
+description: "The Forest Watch - aplikasi ranger: pelaporan ground-check hotspot kebakaran hutan, offline-first."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  camera: ^0.12.1
+  connectivity_plus: ^7.3.2
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^22.3.2
+  flutter_localizations:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  flutter_riverpod: ^3.4.3
+  flutter_secure_storage: ^11.2.0
+  geolocator: ^14.0.1
+  go_router: ^18.1.0
+  hive_ce: ^2.22.0
+  hive_ce_flutter: ^2.5.0
+  image: ^4.12.0
+  intl: ^0.20.3
+  json_annotation: ^4.12.0
+  latlong2: ^0.10.1
+  logger: ^2.8.0
+  path_provider: ^2.1.6
+  # Pin 12.x: permission_handler_android 14.x butuh compileSdk 37 (belum bisa di-resolve toolchain; issue upstream #1556).
+  permission_handler: ^12.0.3
+  uuid: ^4.6.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.17.1
+  json_serializable: ^6.15.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/seed/

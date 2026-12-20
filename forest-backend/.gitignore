@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime data (created by the mock server)
+data/
+uploads/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,107 @@
+[
+  {
+    "account_id": "Admin",
+    "badge_id": "Admin",
+    "badge_key": "admin",
+    "full_name": "Admin",
+    "squad_number": "PUSDALOPS",
+    "base_camp": "Pusdalops Palangka Raya",
+    "role": "admin",
+    "status": "active",
+    "pin_hash": "423a1154e3fdf2d7bfa86293780ca05cd6f32052687c3e0ad905a66dd55e8810",
+    "pin_salt": "046c280e7d6693e772ef48d90f093ba6",
+    "base_location": {
+      "latitude": -2.2098,
+      "longitude": 113.9167
+    },
+    "created_at": "2026-10-01T00:00:00Z",
+    "created_by": "seed",
+    "approved_at": "2026-10-01T00:00:00Z",
+    "approved_by": "seed",
+    "last_login_at": null
+  },
+  {
+    "account_id": "Anton Setia",
+    "badge_id": "Anton Setia",
+    "badge_key": "anton setia",
+    "full_name": "Anton Setia",
+    "squad_number": "PUSDALOPS",
+    "base_camp": "Pusdalops Palangka Raya",
+    "role": "operator",
+    "status": "active",
+    "pin_hash": "f13d922b93bddab0d445a9369a1940ae7dd6a527a6b68b57cd7e2c49b51f494b",
+    "pin_salt": "4b11f229233a2a1ec19a1df65fc824ba",
+    "base_location": {
+      "latitude": -2.2098,
+      "longitude": 113.9167
+    },
+    "created_at": "2026-10-01T00:00:00Z",
+    "created_by": "seed",
+    "approved_at": "2026-10-01T00:00:00Z",
+    "approved_by": "seed",
+    "last_login_at": null
+  },
+  {
+    "account_id": "operator001",
+    "badge_id": "operator001",
+    "badge_key": "operator001",
+    "full_name": "operator001",
+    "squad_number": "PUSDALOPS",
+    "base_camp": "Pusdalops Palangka Raya",
+    "role": "operator",
+    "status": "active",
+    "pin_hash": "87f3b3f01b542b1cbfd598ebbb692393c721b03c735f842c2c5c6e904d26feee",
+    "pin_salt": "209fde9f25fa5674a7863f0f13e036c8",
+    "base_location": {
+      "latitude": -2.2098,
+      "longitude": 113.9167
+    },
+    "created_at": "2026-10-01T00:00:00Z",
+    "created_by": "seed",
+    "approved_at": "2026-10-01T00:00:00Z",
+    "approved_by": "seed",
+    "last_login_at": null
+  },
+  {
+    "account_id": "Andi Putra",
+    "badge_id": "Andi Putra",
+    "badge_key": "andi putra",
+    "full_name": "Andi Putra",
+    "squad_number": "REGU-ALPHA-02",
+    "base_camp": "Posko Sebangau Selatan",
+    "role": "ranger",
+    "status": "active",
+    "pin_hash": "751d2dc8892ee464a79df9ef2a70e2d96f174e1979853ba255afe1d7bad296f2",
+    "pin_salt": "c971998c1f54c1ed6f8549129dd03fc5",
+    "base_location": {
+      "latitude": -2.5431,
+      "longitude": 111.4812
+    },
+    "created_at": "2026-10-01T00:00:00Z",
+    "created_by": "seed",
+    "approved_at": "2026-10-01T00:00:00Z",
+    "approved_by": "seed",
+    "last_login_at": null
+  },
+  {
+    "account_id": "ranger001",
+    "badge_id": "ranger001",
+    "badge_key": "ranger001",
+    "full_name": "ranger001",
+    "squad_number": "REGU-BRAVO-01",
+    "base_camp": "Posko Bukit Raya",
+    "role": "ranger",
+    "status": "active",
+    "pin_hash": "6c085f0dd617a57b21b2d8eb0de701af4f5eb0f8c184472ac8c3694b9b62f930",
+    "pin_salt": "5c25977a0e9e27876b064c38a241cd68",
+    "base_location": {
+      "latitude": -2.4215,
+      "longitude": 111.4437
+    },
+    "created_at": "2026-10-01T00:00:00Z",
+    "created_by": "seed",
+    "approved_at": "2026-10-01T00:00:00Z",
+    "approved_by": "seed",
+    "last_login_at": null
+  }
+]

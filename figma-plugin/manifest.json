@@ -1,0 +1,8 @@
+{
+  "name": "The Forest Watch UI Generator",
+  "id": "the-forest-watch-ui-generator",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page"
+}

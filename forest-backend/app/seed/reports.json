@@ -1,0 +1,25 @@
+[
+  {
+    "report_id": "REP-20261020-0014",
+    "client_id": "seed-example-0001",
+    "ranger_id": "Andi Putra",
+    "ranger_name": "Andi Putra",
+    "badge_id": "Andi Putra",
+    "squad_number": "REGU-ALPHA-02",
+    "base_camp": "Posko Sebangau Selatan",
+    "hotspot_id": "HS-20261020-0089",
+    "latitude": -2.53418,
+    "longitude": 111.45235,
+    "gps_accuracy_m": 6.5,
+    "urgency_status": "DARURAT_EVAKUASI",
+    "description": "Ditemukan titik api menyala di lahan gambut, estimasi luas 1.2 hektar, angin bertiup ke utara.",
+    "estimated_area_m2": 12000,
+    "vegetation_type": "Hutan gambut sekunder",
+    "wind_direction": "N",
+    "water_access": "FAR",
+    "photos": [],
+    "status": "VERIFIED_ACTIVE_FIRE",
+    "synced_at": "2026-10-20T10:42:15Z",
+    "server_received_at": "2026-10-20T10:42:15Z"
+  }
+]

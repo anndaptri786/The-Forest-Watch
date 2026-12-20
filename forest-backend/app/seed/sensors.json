@@ -1,0 +1,68 @@
+[
+  {
+    "sensor_id": "IOT-SBG-01",
+    "name": "Menara Sebangau Utara",
+    "latitude": -2.45,
+    "longitude": 111.4,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.3.1"
+  },
+  {
+    "sensor_id": "IOT-SBG-02",
+    "name": "Menara Sebangau Timur",
+    "latitude": -2.49,
+    "longitude": 111.47,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.3.1"
+  },
+  {
+    "sensor_id": "IOT-SBG-03",
+    "name": "Menara Sebangau Tengah",
+    "latitude": -2.52,
+    "longitude": 111.53,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.3.0"
+  },
+  {
+    "sensor_id": "IOT-SBG-04",
+    "name": "Menara Sebangau Selatan",
+    "latitude": -2.56,
+    "longitude": 111.44,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.3.1"
+  },
+  {
+    "sensor_id": "IOT-SBG-05",
+    "name": "Menara Sebangau Barat",
+    "latitude": -2.6,
+    "longitude": 111.51,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.2.9"
+  },
+  {
+    "sensor_id": "IOT-SBG-06",
+    "name": "Menara Sebangau Timur Laut",
+    "latitude": -2.44,
+    "longitude": 111.55,
+    "conservation_area": "Taman Nasional Sebangau",
+    "status": "ONLINE",
+    "battery_pct": null,
+    "last_seen": null,
+    "firmware": "fw-2.3.1"
+  }
+]
